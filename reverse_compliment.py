@@ -1,0 +1,1 @@
+find opposite, backward DNA strand
